@@ -27,7 +27,6 @@
 ![K6](https://img.shields.io/badge/K6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI/CD-blue?style=for-the-badge)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=white)
 ![Chrome](https://img.shields.io/badge/Chrome-4285F4?style=for-the-badge&logo=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=black)
@@ -42,8 +41,7 @@
 
 ## Sobre Mim
 
-Sou um profissional de Quality Assurance (QA) focado em garantir a excelência de softwares. Minha atuação une a precisão dos testes manuais à eficiência da automação de testes e validação de APIs. Utilizo metodologias ágeis para integrar qualidade desde o início do ciclo de desenvolvimento, focando sempre na melhor experiência do usuário final.
-
+Sou Analista de QA com foco em automação de testes web e de API, usando Playwright, Cypress e Postman. Também atuo com testes manuais e documentação de bugs. Curso Análise e Desenvolvimento de Sistemas e estou me aprofundando na avaliação de sistemas com IA (LLMs e RAG). Minha formação em Fisioterapia contribui com investigação de causas e atenção às necessidades dos usuários.
 
 ---
 
