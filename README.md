@@ -50,7 +50,7 @@ Sou um profissional de Quality Assurance (QA) focado em garantir a excelência d
 
 ### 🛠️ Habilidades Técnicas
 
-* **Automação:** Cypress | Playwright |
+* **Automação:** Cypress | Playwright 
 * **Linguagens:** JavaScript | TypeScript| Python
 * **Testes de API:** Postman | RestAssured
 * **Metodologias:** Scrum | Kanban
