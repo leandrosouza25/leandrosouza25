@@ -9,11 +9,8 @@
 
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-EE376D?style=for-the-badge&logo=appium&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -53,8 +50,8 @@ Sou um profissional de Quality Assurance (QA) focado em garantir a excelência d
 
 ### 🛠️ Habilidades Técnicas
 
-* **Automação:** Cypress | Playwright | Selenium | Appium 
-* **Linguagens:** JavaScript | TypeScript | Java | Python
+* **Automação:** Cypress | Playwright |
+* **Linguagens:** JavaScript | TypeScript| Python
 * **Testes de API:** Postman | RestAssured
 * **Metodologias:** Scrum | Kanban
 * **Gestão de Bugs:** Jira | Trello | Azure DevOps
@@ -68,7 +65,7 @@ Sou um profissional de Quality Assurance (QA) focado em garantir a excelência d
 ### 🧪 Áreas de Especialidade
 
 * **Testes Manuais:** Escrita de casos de teste, testes exploratórios e de regressão.
-* **Automação de Testes:** Criação de scripts robustos para interfaces web, mobile e APIs.
+* **Automação de Testes:** Criação de scripts robustos para interfaces web e APIs.
 * **Documentação:** Relatórios de bugs claros, detalhados e fáceis de reproduzir.
 
 
