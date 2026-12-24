@@ -1,4 +1,4 @@
-# Leandro Souza | Quality Assurance Engineer (QA)
+# Leandro Souza | QA Automation
 
 
 
